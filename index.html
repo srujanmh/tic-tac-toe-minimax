@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Toe vs Minimax</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Tic&#8209;Tac&#8209;Toe <span>vs Minimax</span></h1>
+      <p class="tagline">Can you beat the machine? On Hard, nobody can.</p>
+    </header>
+
+    <section class="controls" aria-label="Game settings">
+      <div class="segmented" role="radiogroup" aria-label="Difficulty">
+        <button type="button" data-level="easy" role="radio">Easy</button>
+        <button type="button" data-level="medium" role="radio">Medium</button>
+        <button type="button" data-level="hard" role="radio">Hard</button>
+      </div>
+      <div class="segmented" role="radiogroup" aria-label="Play as">
+        <button type="button" data-side="X" role="radio">Play X</button>
+        <button type="button" data-side="O" role="radio">Play O</button>
+      </div>
+    </section>
+
+    <p id="status" class="status" aria-live="polite">Your move.</p>
+
+    <div id="board" class="board" role="grid" aria-label="Game board"></div>
+
+    <section class="score" aria-label="Scoreboard">
+      <div><span id="score-you">0</span><small>You</small></div>
+      <div><span id="score-draw">0</span><small>Draws</small></div>
+      <div><span id="score-ai">0</span><small>AI</small></div>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="restart" class="primary">New game</button>
+      <button type="button" id="reset-score" class="ghost">Reset score</button>
+    </div>
+
+    <footer>Keys 1&ndash;9 place a mark &middot; R starts a new game</footer>
+  </main>
+
+  <script src="ai.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
